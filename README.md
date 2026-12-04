@@ -22,7 +22,7 @@ The model follows a **Star Schema** design for optimal query performance and cle
 * **Dim Promotion:** Campaign details (`PromotionID`, `Promotion Name`, `Ad Type`, `Coupon Code`, `Discount Percentage`)
 * **Date Tables & Measures Table:** Dedicated calendar tables for period-over-period comparisons and a centralized folder for DAX measures
 
-![Data Model](Screenshots/6_Data_Model.png)
+![Data Model](Dashboard%20Screenshots/Screenshot%202026-12-04%20222544.png)
 
 ---
 
@@ -39,23 +39,23 @@ The model follows a **Star Schema** design for optimal query performance and cle
 
 ### 1. Executive Overview
 Displays total orders, city-wise sales map, promotion category discounts, profit vs. net sales correlation, and multi-year sales trends.
-![Overview](Screenshots/1_Overview.png)
+![Overview](Dashboard%20Screenshots/Screenshot%202026-12-04%20223159.png)
 
 ### 2. Top & Bottom 5 Product Analysis
 Ranks the top 5 and bottom 5 products across three key metrics: Total Sales, Units Sold, and Total Profit.
-![Top Bottom 5](Screenshots/2_Top_Bottom_5.png)
+![Top Bottom 5](Dashboard%20Screenshots/Screenshot%202026-12-04%20223652.png)
 
 ### 3. Period-over-Period Comparison
 Features dual date slicers (`Date Filter 1` & `Date Filter 2`) to compare Sales, Profit, and Quantity across custom timeframes.
-![Comparison](Screenshots/3_Comparison.png)
+![Comparison](Dashboard%20Screenshots/Screenshot%202026-12-04%20224008.png)
 
 ### 4. Edit Interactions & Custom Filtering
 Demonstrates controlled visual interactions across independent date ranges for side-by-side KPI benchmarking.
-![Edit Interactions](Screenshots/4_Edit_Interactions.png)
+![Edit Interactions](Dashboard%20Screenshots/Screenshot%202026-12-04%20224229.png)
 
 ### 5. Detailed Transaction Table View
 Provides granular order-level reporting with dynamic slicers for Date, Customer Name, Product Name, and Promotion Name.
-![Table Visual](Screenshots/5_Table_Visual.png)
+![Table Visual](Dashboard%20Screenshots/Screenshot%202026-12-04%20224508.png)
 
 ---
 
