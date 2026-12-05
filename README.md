@@ -51,11 +51,11 @@ Features dual date slicers (`Date Filter 1` & `Date Filter 2`) to compare Sales,
 
 ### 4. Edit Interactions & Custom Filtering
 Demonstrates controlled visual interactions across independent date ranges for side-by-side KPI benchmarking.
-![Edit Interactions](Dashboard%20Screenshots/Screenshot%202026-12-04%20224229.png)
+![Edit Interactions](Dashboard%20Screenshots/Screenshot%202026-12-04%224008.png)
 
 ### 5. Detailed Transaction Table View
 Provides granular order-level reporting with dynamic slicers for Date, Customer Name, Product Name, and Promotion Name.
-![Table Visual](Dashboard%20Screenshots/Screenshot%202026-12-04%20224508.png)
+![Table Visual](Dashboard%20Screenshots/Screenshot%202026-12-04%20224229.png)
 
 ---
 
