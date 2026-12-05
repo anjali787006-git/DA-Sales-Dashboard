@@ -47,7 +47,7 @@ Ranks the top 5 and bottom 5 products across three key metrics: Total Sales, Uni
 
 ### 3. Period-over-Period Comparison
 Features dual date slicers (`Date Filter 1` & `Date Filter 2`) to compare Sales, Profit, and Quantity across custom timeframes.
-![Comparison](Dashboard%20Screenshots/Screenshot%202026-12-04%20224008.png)
+![Comparison](Dashboard%20Screenshots/Screenshot%202026-12-04%20223652.png)
 
 ### 4. Edit Interactions & Custom Filtering
 Demonstrates controlled visual interactions across independent date ranges for side-by-side KPI benchmarking.
