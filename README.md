@@ -22,7 +22,7 @@ The model follows a **Star Schema** design for optimal query performance and cle
 * **Dim Promotion:** Campaign details (`PromotionID`, `Promotion Name`, `Ad Type`, `Coupon Code`, `Discount Percentage`)
 * **Date Tables & Measures Table:** Dedicated calendar tables for period-over-period comparisons and a centralized folder for DAX measures
 
-![Data Model](Dashboard%20Screenshots/Screenshot%202026-12-04%20222544.png)
+![Data Model](Dashboard%20Screenshots/Screenshot%202026-12-04%20224508.png)
 
 ---
 
