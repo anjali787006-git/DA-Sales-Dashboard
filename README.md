@@ -43,7 +43,7 @@ Displays total orders, city-wise sales map, promotion category discounts, profit
 
 ### 2. Top & Bottom 5 Product Analysis
 Ranks the top 5 and bottom 5 products across three key metrics: Total Sales, Units Sold, and Total Profit.
-![Top Bottom 5](Dashboard%20Screenshots/Screenshot%202026-12-04%20223652.png)
+![Top Bottom 5](Dashboard%20Screenshots/Screenshot%202026-12-04%20223159.png)
 
 ### 3. Period-over-Period Comparison
 Features dual date slicers (`Date Filter 1` & `Date Filter 2`) to compare Sales, Profit, and Quantity across custom timeframes.
